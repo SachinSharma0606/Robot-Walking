@@ -26,10 +26,3 @@ Start the FastAPI server:
 uvicorn application.main:app --reload
 
 ```
-## 📽️ Demo Video
-
-[![Watch Demo Video](https://img.shields.io/badge/Click_to-Watch_Demo-green?style=for-the-badge&logo=google-drive)](https://drive.google.com/file/d/1bPSYQn7kLsT8d4uBvrBaFzBOi7Y7WcfP/view?usp=drive_link)
-
-You can click the badge above or [click here to watch the video](https://drive.google.com/file/d/1bPSYQn7kLsT8d4uBvrBaFzBOi7Y7WcfP/view?usp=drive_link).
-
----
